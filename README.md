@@ -47,7 +47,7 @@ Charts created using Matplotlib, Seaborn, and Plotly:
 - Count Plot
 - Violin Plot
 - Heatmap
-- 
+
 ## 💡 Expected Outcomes
 - Understand used car price distributions.
 - Identify factors associated with selling prices.
